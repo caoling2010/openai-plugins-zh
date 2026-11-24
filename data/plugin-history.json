@@ -1,282 +1,282 @@
 {
   "adobe": {
     "firstSeenAt": "2026-09-30T02:30:41.284Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "airtable": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "atlassian-rovo": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "boltz-api-cli": {
     "firstSeenAt": "2026-06-23T06:30:13.361Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "browser": {
     "firstSeenAt": "2026-05-29T13:28:45.447Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "build-ios-apps": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "build-macos-apps": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "build-web-apps": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "build-web-data-visualization": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "canva": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "chatcut": {
     "firstSeenAt": "2026-09-30T02:30:41.284Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "chrome": {
     "firstSeenAt": "2026-05-29T13:28:45.447Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "circleci": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "clickup": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "cloudflare": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "coderabbit": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "codex-security": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "computer-use": {
     "firstSeenAt": "2026-05-29T13:28:45.447Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "consensus": {
     "firstSeenAt": "2026-09-30T02:30:41.284Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "creative-production": {
     "firstSeenAt": "2026-06-02T00:00:00.000Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "data-analytics": {
     "firstSeenAt": "2026-06-02T00:00:00.000Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "datadog": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "documents": {
     "firstSeenAt": "2026-05-29T13:28:45.447Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "dropbox": {
     "firstSeenAt": "2026-09-30T02:30:41.284Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "expo": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "figma": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "game-studio": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "github": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "gmail": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "google-calendar": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "google-drive": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "granola": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "higgsfield": {
     "firstSeenAt": "2026-09-30T02:30:41.284Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "hyperframes": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "investment-banking": {
     "firstSeenAt": "2026-06-02T00:00:00.000Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "life-science-research": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "linear": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "lovable": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "magicpath": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "mixpanel-headless": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "monday-com": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "ngs-analysis": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "notion": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "nvidia": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "openai-ads-conversions": {
     "firstSeenAt": "2026-06-19T07:33:12.491Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "openai-developers": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "outlook-calendar": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "outlook-email": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "plugin-eval": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "posthog": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "presentations": {
     "firstSeenAt": "2026-05-29T13:28:45.447Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "product-design": {
     "firstSeenAt": "2026-06-02T00:00:00.000Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "public-equity-investing": {
     "firstSeenAt": "2026-06-02T00:00:00.000Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "remotion": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "sales": {
     "firstSeenAt": "2026-06-02T00:00:00.000Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "sentry": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "sharepoint": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "shopify": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "slack": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "spreadsheets": {
     "firstSeenAt": "2026-05-29T13:28:45.447Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "stripe": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "supabase": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "superpowers": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "teams": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "temporal": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "test-android-apps": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "twilio-developer-kit": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "vercel": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "zoom": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   },
   "zotero": {
     "firstSeenAt": "2026-05-21T13:23:06.577Z",
-    "lastSeenAt": "2026-11-23T10:55:02.884Z"
+    "lastSeenAt": "2026-11-24T12:38:24.238Z"
   }
 }
