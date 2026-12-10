@@ -2,8 +2,8 @@
   "meta": {
     "source": "https://github.com/openai/plugins",
     "supplementalSource": "Official Codex system plugin metadata snapshots",
-    "generatedAt": "2026-12-09T15:05:16.466Z",
-    "count": 70,
+    "generatedAt": "2026-12-10T16:58:59.677Z",
+    "count": 71,
     "translationProvider": "deepseek",
     "translationModel": "deepseek-chat",
     "newPluginWindowDays": 7
@@ -698,6 +698,26 @@
       "translationStatus": "deepseek",
       "firstSeenAt": "2026-05-21T13:23:06.577Z",
       "isNew": false
+    },
+    {
+      "id": "daybreak-red-team",
+      "name": "Daybreak Red Team",
+      "version": "0.1.12",
+      "category": "Security",
+      "categoryZh": "安全",
+      "developer": "OpenAI",
+      "description": "需要获得批准访问权限。安装此插件不会获得 Daybreak Red Team 的访问权限。请使用已批准项目的 API key 来定义范围、运行托管评估、监控进度并审查发现。",
+      "keywords": [],
+      "terms": [],
+      "homepage": "https://openai.com/daybreak/red-team/",
+      "officialInfo": "",
+      "repository": "https://github.com/openai/plugins",
+      "brandColor": "#111827",
+      "logo": "./assets/icon.png",
+      "sourcePath": "plugins/daybreak-red-team/.codex-plugin/plugin.json",
+      "translationStatus": "deepseek",
+      "firstSeenAt": "2026-12-10T16:58:38.257Z",
+      "isNew": true
     },
     {
       "id": "documents",
