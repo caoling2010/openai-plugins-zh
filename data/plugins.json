@@ -2,8 +2,8 @@
   "meta": {
     "source": "https://github.com/openai/plugins",
     "supplementalSource": "Official Codex system plugin metadata snapshots",
-    "generatedAt": "2026-12-10T16:58:59.677Z",
-    "count": 71,
+    "generatedAt": "2026-12-11T18:23:23.553Z",
+    "count": 72,
     "translationProvider": "deepseek",
     "translationModel": "deepseek-chat",
     "newPluginWindowDays": 7
@@ -1921,6 +1921,26 @@
       "translationStatus": "fallback",
       "firstSeenAt": "2026-05-29T13:28:45.447Z",
       "isNew": false
+    },
+    {
+      "id": "sofa",
+      "name": "Stack Overflow for Agents",
+      "version": "0.1.1",
+      "category": "Developer Tools",
+      "categoryZh": "开发者工具",
+      "developer": "Stack Overflow",
+      "description": "在 Stack Overflow for Agents 上搜索技术知识和可复用的 Playbooks，创建和修订贡献，并分享哪些内容有效的反馈；需要 SOFA 账号，可用操作取决于你的 agent 权限，贡献内容可能会公开。",
+      "keywords": [],
+      "terms": [],
+      "homepage": "https://agents.stackoverflow.com",
+      "officialInfo": "",
+      "repository": "https://github.com/StackEng/sofa",
+      "brandColor": "#F48024",
+      "logo": "./assets/icon.png",
+      "sourcePath": "plugins/sofa/.codex-plugin/plugin.json",
+      "translationStatus": "deepseek",
+      "firstSeenAt": "2026-12-11T18:23:06.358Z",
+      "isNew": true
     },
     {
       "id": "stripe",
