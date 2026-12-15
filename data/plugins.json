@@ -2,8 +2,8 @@
   "meta": {
     "source": "https://github.com/openai/plugins",
     "supplementalSource": "Official Codex system plugin metadata snapshots",
-    "generatedAt": "2026-12-14T17:41:47.681Z",
-    "count": 72,
+    "generatedAt": "2026-12-15T21:51:27.150Z",
+    "count": 73,
     "translationProvider": "deepseek",
     "translationModel": "deepseek-chat",
     "newPluginWindowDays": 7
@@ -698,6 +698,36 @@
       "translationStatus": "deepseek",
       "firstSeenAt": "2026-05-21T13:23:06.577Z",
       "isNew": false
+    },
+    {
+      "id": "defense-factory",
+      "name": "Daybreak",
+      "version": "0.1.95",
+      "category": "Security",
+      "categoryZh": "安全",
+      "developer": "OpenAI",
+      "description": "在 Codex 聊天中使用 Daybreak 审查你的安全策略、扫描你的代码检出并修复发现的问题。",
+      "keywords": [
+        "Daybreak",
+        "Daybreak Defense Factory",
+        "security",
+        "code-review",
+        "diff-review",
+        "appsec",
+        "threat-modeling"
+      ],
+      "terms": [
+        "Codex"
+      ],
+      "homepage": "https://openai.com/",
+      "officialInfo": "",
+      "repository": "https://github.com/openai/codex-security",
+      "brandColor": "#111111",
+      "logo": "./assets/defense-factory.svg",
+      "sourcePath": "plugins/defense-factory/.codex-plugin/plugin.json",
+      "translationStatus": "deepseek",
+      "firstSeenAt": "2026-12-15T21:51:13.011Z",
+      "isNew": true
     },
     {
       "id": "daybreak-red-team",
