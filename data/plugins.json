@@ -2,7 +2,7 @@
   "meta": {
     "source": "https://github.com/openai/plugins",
     "supplementalSource": "Official Codex system plugin metadata snapshots",
-    "generatedAt": "2026-12-22T09:11:09.707Z",
+    "generatedAt": "2026-12-23T08:54:16.681Z",
     "count": 73,
     "translationProvider": "deepseek",
     "translationModel": "deepseek-chat",
@@ -702,7 +702,7 @@
     {
       "id": "defense-factory",
       "name": "Daybreak",
-      "version": "0.1.96",
+      "version": "0.1.97",
       "category": "Security",
       "categoryZh": "安全",
       "developer": "OpenAI",
@@ -727,7 +727,7 @@
       "sourcePath": "plugins/defense-factory/.codex-plugin/plugin.json",
       "translationStatus": "deepseek",
       "firstSeenAt": "2026-12-15T21:51:13.011Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "daybreak-red-team",
